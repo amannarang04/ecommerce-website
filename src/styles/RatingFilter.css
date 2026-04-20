@@ -1,0 +1,47 @@
+/* Rating Filter */
+.rating-filter {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.rating-filter h4 {
+  margin-bottom: 12px;
+  color: var(--dark-color);
+  font-size: 14px;
+}
+
+.rating-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rating-option {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 8px;
+  font-size: 13px;
+  color: #666;
+}
+
+.rating-option input {
+  cursor: pointer;
+  width: 16px;
+  height: 16px;
+}
+
+.rating-option span {
+  text-transform: capitalize;
+}
+
+.rating-option input:checked + span {
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+.rating-option:hover {
+  color: var(--dark-color);
+}

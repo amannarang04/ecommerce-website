@@ -1,0 +1,163 @@
+/* Product Reviews */
+.product-reviews {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  margin-top: 40px;
+}
+
+.product-reviews h3 {
+  font-size: 20px;
+  margin-bottom: 25px;
+  color: var(--dark-color);
+}
+
+.reviews-summary {
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.rating-summary {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 40px;
+}
+
+.average-rating {
+  text-align: center;
+}
+
+.rating-number {
+  font-size: 48px;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+.rating-stars {
+  font-size: 24px;
+  margin: 5px 0;
+}
+
+.reviews-count {
+  font-size: 13px;
+  color: #999;
+}
+
+.rating-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.rating-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.stars-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 50px;
+  font-size: 13px;
+  color: #666;
+}
+
+.filled-star {
+  color: #f39c12;
+}
+
+.bar {
+  flex: 1;
+  height: 8px;
+  background: #f0f0f0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  background: var(--secondary-color);
+  border-radius: 4px;
+}
+
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.review-item {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.review-item:last-child {
+  border-bottom: none;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.reviewer-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.reviewer-name {
+  font-weight: bold;
+  color: var(--dark-color);
+  font-size: 14px;
+}
+
+.review-date {
+  font-size: 12px;
+  color: #999;
+}
+
+.review-rating {
+  font-size: 16px;
+}
+
+.review-title {
+  margin: 0 0 8px 0;
+  color: var(--dark-color);
+  font-size: 14px;
+}
+
+.review-text {
+  color: #666;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .product-reviews {
+    padding: 20px;
+  }
+
+  .rating-summary {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .rating-number {
+    font-size: 36px;
+  }
+
+  .review-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .review-rating {
+    align-self: flex-start;
+  }
+}

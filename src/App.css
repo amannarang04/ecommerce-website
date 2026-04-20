@@ -1,0 +1,36 @@
+/* Import all component styles */
+@import './styles/globals.css';
+@import './styles/Navbar.css';
+@import './styles/ProductCard.css';
+@import './styles/ProductGrid.css';
+@import './styles/CartItem.css';
+@import './styles/SearchBar.css';
+@import './styles/Filters.css';
+@import './styles/CategoryTabs.css';
+@import './styles/SortDropdown.css';
+@import './styles/RatingFilter.css';
+@import './styles/Home.css';
+@import './styles/Products.css';
+@import './styles/ProductDetails.css';
+@import './styles/ProductImageCarousel.css';
+@import './styles/ProductReviews.css';
+@import './styles/QuickViewModal.css';
+@import './styles/Breadcrumbs.css';
+@import './styles/RecentProducts.css';
+@import './styles/RelatedProducts.css';
+@import './styles/Cart.css';
+@import './styles/Wishlist.css';
+@import './styles/Checkout.css';
+@import './styles/ErrorBoundary.css';
+
+/* Root level styles */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f9f9f9;
+}
+
+main {
+  flex: 1;
+}

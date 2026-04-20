@@ -1,0 +1,46 @@
+/* Recent Products */
+.recent-products {
+  background: white;
+  padding: 40px 20px;
+  margin: 40px 0;
+  border-top: 1px solid var(--border-color);
+}
+
+.recent-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.recent-header h2 {
+  font-size: 24px;
+  color: var(--dark-color);
+}
+
+.view-all-link {
+  color: var(--primary-color);
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.view-all-link:hover {
+  color: #ff5252;
+}
+
+.recent-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+@media (max-width: 768px) {
+  .recent-products {
+    padding: 30px 15px;
+  }
+
+  .recent-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
